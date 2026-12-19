@@ -1,0 +1,7 @@
+langchain
+langchain-cohere
+langchain-docling[local]
+langchain-text-splitters
+langchain-chroma
+sentence-transformers
+langchain-huggingface
